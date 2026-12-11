@@ -1,0 +1,2 @@
+{"step_id": "s2", "ts": "2026-12-10T04:06:00Z", "modality": "audio", "kind": "approve", "ref": "voice-approval.mp3", "note": "Human approved by voice: \"yes, send it\", then confirmed in text"}
+{"step_id": "s3", "ts": "2026-12-11T03:31:00Z", "modality": "text", "kind": "approve", "ref": null, "note": "Approved, no changes"}

@@ -1,0 +1,8 @@
+{"step_id": "s1", "ts": "2026-12-10T03:30:00Z", "modality": "text", "kind": "propose", "ref": null, "note": "Propose: deploy the summary service to staging"}
+{"step_id": "s1", "ts": "2026-12-10T03:31:00Z", "modality": "text", "kind": "note", "ref": "deploy-log.txt", "note": "Deploy log attached: 42 lines, no errors"}
+{"step_id": "s1", "ts": "2026-12-10T03:32:00Z", "modality": "image", "kind": "evidence", "ref": "summary-chart.svg", "note": "Summary chart after deploy"}
+{"step_id": "s2", "ts": "2026-12-10T04:05:00Z", "modality": "text", "kind": "propose", "ref": null, "note": "Propose: send the sign-off email to the client"}
+{"step_id": "s2", "ts": "2026-12-10T04:06:00Z", "modality": "audio", "kind": "approve", "ref": "voice-approval.mp3", "note": "Human approved by voice: \"yes, send it\", then confirmed in text"}
+{"step_id": "s2", "ts": "2026-12-10T04:07:00Z", "modality": "text", "kind": "send", "ref": null, "note": "Sign-off email sent to client@example.com"}
+{"step_id": "s3", "ts": "2026-12-11T03:30:00Z", "modality": "text", "kind": "propose", "ref": null, "note": "Propose: publish the weekly summary"}
+{"step_id": "s3", "ts": "2026-12-11T03:31:00Z", "modality": "text", "kind": "approve", "ref": null, "note": "Approved, no changes"}
